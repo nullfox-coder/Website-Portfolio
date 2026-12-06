@@ -1,6 +1,6 @@
 import { Tilt } from "react-tilt"
 import { motion } from "framer-motion"
-import { github } from "../assets"
+import { link } from "../assets"
 import PropTypes from 'prop-types';
 import { SectionWrapper } from "../hoc"
 import { styles } from "../styles"
@@ -19,16 +19,16 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link})
       >
         <div className="relative w-full h-[230px]">
           <img src={image} alt={name}
-            className="w-full h-full objects-cover rounded-2xl"
+            className="w-full h-full object-cover rounded-2xl"
           />
           <div className="absolute inset-0 flex justify-end m-3 card-img_hover">
             <div 
               onClick={() => window.open(source_code_link,"_blank")}
               className="black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer"     
             >
-              <img src={github}
-               alt='github'
-               className="w-1/2 h-1/2 onject-contain"
+              <img src={link}
+               alt='Open project'
+               className="w-1/2 h-1/2 object-contain"
               />
             </div>
           </div>
@@ -74,12 +74,8 @@ const Works = () => {
 
         <div>
           <motion.p className="mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]">
-          Through my academic journey, I applied a strong focus on building my programming and development abilities.
-          I am detail-oriented and meticulous when managing competing priorities within tight deadlines. 
-          I work best in roles where utilizing programming and analytics skills allows me to make a positive impact
-          while using creative problem-solving to resolve issues and achieve goals.
-          The project which i have worked upon were mainly on problem solving and developing some algorithms.
-          I have attached some of my work samples below
+          The first six are products I built at Societal: our AI studio and five of our apps on Google Play.
+          Each card links to the product. The rest are earlier projects from my studies and training.
           </motion.p>
         </div>
 

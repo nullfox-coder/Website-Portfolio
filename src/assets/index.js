@@ -4,6 +4,7 @@ import creator from "./creator.png";
 import mobile from "./mobile.png";
 import web from "./web.png";
 import github from "./github.png";
+import link from "./link.svg";
 import menu from "./menu.svg";
 import close from "./close.svg";
 
@@ -20,11 +21,11 @@ import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import threejs from "./tech/threejs.svg";
-import photography from "./photography.png";
+import photography from "./photography.webp";
 import mrs from "./mrs.png";
-import global_terrorism from "./global_terrorism.png";
+import global_terrorism from "./global_terrorism.webp";
 import blockchain from "./blockchain.png";
-import language1 from "./language1.png";
+import language1 from "./language1.webp";
 import language2 from "./language2.png";
 import mobile2 from "./mobile2.png";
 import javascript1 from "./javascript1.png";
@@ -32,9 +33,16 @@ import streamlit from "./streamlit.svg";
 import django from "./tech/django.png"
 import pg from "./tech/pg.png"
 import playwright from "./tech/playwright.png";
-import grocery from "./grocery.png";
-import buildings from "./buildings.jpg"
-import pathfinder from "./pathfinder.png"
+import grocery from "./grocery.webp";
+import buildings from "./buildings.webp"
+import pathfinder from "./pathfinder.webp"
+import flutter from "./tech/flutter.png";
+import projectStudio from "./project-studio.webp";
+import projectWifiMap from "./project-wifi-map.webp";
+import projectWifiAr from "./project-wifi-ar.webp";
+import projectWpsTester from "./project-wps-tester.webp";
+import projectPdfReader from "./project-pdf-reader.webp";
+import projectBubbleBlast from "./project-bubble-blast.webp";
 
 
 export {
@@ -44,6 +52,7 @@ export {
   mobile,
   web,
   github,
+  link,
   menu,
   close,
   css,
@@ -73,5 +82,12 @@ export {
   playwright,
   grocery,
   buildings,
-  pathfinder
+  pathfinder,
+  flutter,
+  projectStudio,
+  projectWifiMap,
+  projectWifiAr,
+  projectWpsTester,
+  projectPdfReader,
+  projectBubbleBlast
 };

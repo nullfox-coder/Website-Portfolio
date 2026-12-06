@@ -42,8 +42,11 @@ const About = () => {
       <motion.p 
        variants={fadeIn("","",0.1,1)}
        className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]">
-        I have honed my skills in Data Structures and Algorithms, Backend Development and System Design.
-        I can code in C++, Python and Javascript. 
+        I co-founded Societal Private Limited and lead all of its engineering as CTO.
+        We have shipped 11 Android apps on Google Play, with over 16,000 installs between them,
+        and we are building Studio Conductor, an AI studio for mobile games.
+        Before Societal I was the founding backend developer at Trixno, building APIs,
+        integrations and automation with Django and Node.js.
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>

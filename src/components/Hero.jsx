@@ -32,8 +32,8 @@ const Hero = () => {
           </h1>
 
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            I am a Machine Learning Enthusiast and I develop web applications <br className="sm:block hidden" />
-            server-side applications.
+            Co-Founder &amp; CTO at Societal. <br className="sm:block hidden" />
+            I build mobile apps, games, AI tools and backends.
           </p>
         </div>
       </div>

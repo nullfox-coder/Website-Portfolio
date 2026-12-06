@@ -18,7 +18,14 @@ import {
     javascript1,
     grocery,
     buildings,
-    pathfinder
+    pathfinder,
+    flutter,
+    projectStudio,
+    projectWifiMap,
+    projectWifiAr,
+    projectWpsTester,
+    projectPdfReader,
+    projectBubbleBlast
   } from "../assets";
 
 
@@ -44,8 +51,8 @@ import {
       icon: language1,
     },
     {
-      title: "C++ Developer",
-      icon: language2,
+      title: "Flutter App Developer",
+      icon: flutter,
     },
     {
       title: "Javascript Developer",
@@ -59,6 +66,10 @@ import {
   ];
   
   const technologies = [
+    {
+      name: "Flutter",
+      icon: flutter,
+    },
     {
       name: "HTML 5",
       icon: html,
@@ -107,12 +118,26 @@ import {
   
   const experiences = [
     {
-      title: "Backend Deveoper",
+      title: "Co-Founder & CTO",
+      company_name: "Societal Private Limited",
+      iconBg: "#383E56",
+      date: "May 2026 - Present",
+      points: [
+        "Co-founded Societal Private Limited and lead all of its engineering.",
+        "Shipped 11 Flutter apps on Google Play with over 16,000 installs, including WiFi Map (10K+), WiFi AR (5K+), WPS Tester (1K+) and PDF Reader, our AI document app.",
+        "Building Studio Conductor (in beta), an AI studio that takes mobile games from idea to store launch with Claude, Codex and Gemini.",
+        "Built our app backends on Cloudflare Workers and Firebase: hotspot maps, moderation, gift claims and push messages.",
+        "Built internal tools: Signpost, our marketing dashboard, and an AI meeting recorder that writes the minutes.",
+        "Built societal.in, studio.societal.in and the websites for our apps.",
+      ],
+    },
+    {
+      title: "Founding Backend Developer",
       company_name: "Trixno",
       iconBg: "#383E56",
-      date: "July 2024 - February 2025",
+      date: "July 2024 - June 2025",
       points: [
-        "Designed and implemented 100+ robust APIs, optimized with Redis caching for performance. ",
+        "Designed and implemented 1000+ robust APIs, optimized with Redis caching for performance. ",
         "Led backend development for 1 project and contributed to 3 others, ensuring scalability and reliability.", 
         "Conducted research to meet client demands, including integrating Meta APIs to develop a WhatsApp Business Solution Provider platform.",
         "Developed scripts to scrape, generate, and automate data for website and testing purposes, streamlining processes.", 
@@ -163,6 +188,132 @@ import {
   ];
   
   const projects = [
+    {
+      name: "Studio Conductor",
+      description:
+        "Our AI studio for mobile games, now in beta. It turns a plain-language request into finished work, sends it to Claude, Codex or Gemini, and checks the result.",
+      tags: [
+        {
+          name: "electron",
+          color: "blue-text-gradient",
+        },
+        {
+          name: "react",
+          color: "green-text-gradient",
+        },
+        {
+          name: "node.js",
+          color: "pink-text-gradient",
+        },
+      ],
+      image: projectStudio,
+      source_code_link: "https://studio.societal.in",
+    },
+    {
+      name: "WiFi Map: WiFi Unlocker",
+      description:
+        "A community WiFi hotspot map with a speed test and 12 network tools. 10K+ installs on Google Play.",
+      tags: [
+        {
+          name: "flutter",
+          color: "blue-text-gradient",
+        },
+        {
+          name: "cloudflare-workers",
+          color: "green-text-gradient",
+        },
+        {
+          name: "d1",
+          color: "pink-text-gradient",
+        },
+      ],
+      image: projectWifiMap,
+      source_code_link: "https://play.google.com/store/apps/details?id=com.epsilon.wifi_map",
+    },
+    {
+      name: "WiFi AR",
+      description:
+        "Maps WiFi signal in augmented reality, finds shared hotspots, and lets people nearby chat and call without internet. 5K+ installs.",
+      tags: [
+        {
+          name: "flutter",
+          color: "blue-text-gradient",
+        },
+        {
+          name: "kotlin",
+          color: "green-text-gradient",
+        },
+        {
+          name: "ar",
+          color: "pink-text-gradient",
+        },
+      ],
+      image: projectWifiAr,
+      source_code_link: "https://play.google.com/store/apps/details?id=com.epsilon.wifichat",
+    },
+    {
+      name: "WPS Tester",
+      description:
+        "Scans WiFi networks, writes a router security report and tests speed. 1K+ installs on Google Play.",
+      tags: [
+        {
+          name: "flutter",
+          color: "blue-text-gradient",
+        },
+        {
+          name: "dart",
+          color: "green-text-gradient",
+        },
+        {
+          name: "android",
+          color: "pink-text-gradient",
+        },
+      ],
+      image: projectWpsTester,
+      source_code_link: "https://play.google.com/store/apps/details?id=com.satyam.wpstester",
+    },
+    {
+      name: "PDF Reader",
+      description:
+        "Reads, converts and edits PDFs on the phone, with text recognition, offline translation and an AI reader.",
+      tags: [
+        {
+          name: "flutter",
+          color: "blue-text-gradient",
+        },
+        {
+          name: "ocr",
+          color: "green-text-gradient",
+        },
+        {
+          name: "ai",
+          color: "pink-text-gradient",
+        },
+      ],
+      image: projectPdfReader,
+      source_code_link: "https://play.google.com/store/apps/details?id=com.societal.pdfreader",
+    },
+    {
+      name: "Bubble Blast",
+      description:
+        "A bubble shooter with 2,000 levels across 80 Indian destinations, playable offline, with a small gift-claims backend.",
+      tags: [
+        {
+          name: "flutter",
+          color: "blue-text-gradient",
+        },
+        {
+          name: "flame",
+          color: "green-text-gradient",
+        },
+        {
+          name: "cloudflare",
+          color: "pink-text-gradient",
+        },
+      ],
+      image: projectBubbleBlast,
+      source_code_link: "https://play.google.com/store/apps/details?id=com.societal.bubbleblast",
+    },
     {
       name: "Photography Portfolio",
       description:

@@ -51,7 +51,7 @@ const Experience = () => {
           <p className={styles.sectionSubText}>
             WHAT I HAVE DONE SO FAR
           </p>
-          <h2 className={styles.sectionHeadText}>Work Experiance</h2>
+          <h2 className={styles.sectionHeadText}>Work Experience</h2>
         </motion.div>
 
         <div className="mt-20 flex flex-col">
@@ -68,7 +68,7 @@ ExperienceCard.propTypes = {
   experience: PropTypes.shape({
     date: PropTypes.string.isRequired,
     iconBg: PropTypes.string.isRequired,
-    icon: PropTypes.string.isRequired,
+    icon: PropTypes.string,
     company_name: PropTypes.string.isRequired,
     title: PropTypes.string.isRequired,
     points: PropTypes.arrayOf(PropTypes.string).isRequired,

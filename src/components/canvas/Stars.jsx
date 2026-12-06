@@ -9,7 +9,7 @@ const Stars = (props) => {
   
   
   
-  inSphere(new Float32Array (5000), {radius:1.2})
+  inSphere(new Float32Array(5001), {radius:1.2}) // 5001: x, y, z for 1,667 stars (5000 left one star NaN)
 
   useFrame((state, delta) => {
     ref.current.rotation.x -= delta/10

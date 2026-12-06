@@ -43,7 +43,7 @@ const Contact = () => {
     )
     .then(() => {
       setLoading(false)
-      alert('Thank you. i will get back to you as soon as possible. ')
+      alert('Thank you. I will get back to you as soon as possible.')
 
     setForm({
       name:'',
@@ -54,7 +54,7 @@ const Contact = () => {
       setLoading(false)
       console.log(error)
 
-      alert('Something went wrong.')
+      alert('Sorry, your message could not be sent. Please try again later.')
     }
     )
   }
@@ -77,6 +77,7 @@ const Contact = () => {
             <span className='text-white font-medium'>Your Name</span>
             <input type="text"
                 name='name'
+                required
                 value={form.name}
                 onChange = {handleChange}
                 placeholder="Type your name"
@@ -89,11 +90,12 @@ const Contact = () => {
             <span className='text-white font-medium'>Your Email</span>
             <input type="email"
                 name='email'
+                required
                 value={form.email}
                 onChange = {handleChange}
                 placeholder="Type your email"
                 className='bg-tertiary py-4 px-6 placeholder:text-secondary
-                          text-white rounded-lg outlined-none border-none font-medium'
+                          text-white rounded-lg outline-none border-none font-medium'
             />
           </label>
           <label 
@@ -102,11 +104,12 @@ const Contact = () => {
             <textarea
                 rows='8'
                 name='message'
+                required
                 value={form.message}
                 onChange = {handleChange}
                 placeholder="Type your message here."
                 className='bg-tertiary py-4 px-6 placeholder:text-secondary
-                          text-white rounded-lg outlined-none border-none font-medium'
+                          text-white rounded-lg outline-none border-none font-medium'
             />
           </label>
           <button

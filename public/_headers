@@ -1,0 +1,8 @@
+# Vite gives files in /assets/ a new name whenever they change, so browsers can keep them.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+# 3D models change rarely: keep them for 30 days.
+/desktop_pc/*
+  Cache-Control: public, max-age=2592000
+/planet/*
+  Cache-Control: public, max-age=2592000
